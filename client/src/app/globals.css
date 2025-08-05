@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f1f2ecaf;
+  --foreground: #171717;
+  --card: #ffffff;
+  --selection:#d8f3af;
+  --input-border:var(--color-gray-700);
+  --input-shadow: #131313;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --angle : 30deg;
+    --background: #0a0a0a;
+    --foreground: #ffffff;
+    --card:  #191a18;
+    --selection: #d3f8c7bf;
+    --input-border: var(--color-gray-50);
+    --input-shadow: #f2f2f2;
+  }
+}
+
+@theme{
+
+  --animate-border-spin: conicalSpin 3s linear infinite;
+
+  @keyframes conicalSpin{
+    0%{
+
+    }
+    100%{
+
+    }
+  }
+
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card:var(--card);
+  --color-inpBorder: var(--input-border);
+  --color-inpShadow:var(--input-shadow);
+  --color-select:var(--selection);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
